@@ -1,0 +1,15 @@
+.apikey
+minify.sh
+batch/
+batch/config.toml
+batch/.env
+batch/.env.bak
+batch/data/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
